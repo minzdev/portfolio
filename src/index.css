@@ -2,81 +2,148 @@
 @tailwind components;
 @tailwind utilities;
 
-@layer base {
-  html {
-    /* Gulir halus antar bagian (Requirement 1.2). */
-    scroll-behavior: smooth;
-  }
-
-  /* Cegah gulir horizontal pada lebar >= 320px (Requirement 9.2, 9.6). */
-  html,
-  body {
-    @apply overflow-x-hidden;
-    max-width: 100%;
-  }
-
-  body {
-    /* Permukaan dasar bertema zinc gelap dengan teks terang; mode terang tetap
-       didukung untuk Req 10. Tanpa warna dasar ini, mode gelap hanya mengubah
-       warna teks komponen sehingga teks nyaris tak terbaca (Req 10.2). */
-    @apply bg-white font-sans text-zinc-900 antialiased transition-colors dark:bg-zinc-950 dark:text-zinc-100;
-    @apply text-body;
-  }
-
-  /* Media responsif secara default: tidak melebihi lebar kontainer induk dan
-     mempertahankan rasio aspek tanpa terpotong/terdistorsi (Requirement 9.4). */
-  img,
-  svg,
-  video {
-    max-width: 100%;
-    height: auto;
-  }
-
-  img {
-    object-fit: contain;
-  }
-
-  /* Hormati preferensi reduksi gerak pengguna (Requirement 12.2). */
-  @media (prefers-reduced-motion: reduce) {
-    html {
-      scroll-behavior: auto;
-    }
-  }
+:root {
+  color-scheme: dark;
+  --phosphor: #33ff66;
+  --phosphor-dim: #1d7a38;
 }
 
-@layer components {
+html {
+  scroll-behavior: smooth;
+}
 
-  /* Kolom konten terpusat dengan "rail" garis vertikal di kedua sisi, meniru
-     bingkai konten ala terminal pada referensi desain. */
-  .content-rail {
-    @apply mx-auto w-full max-w-3xl border-x border-zinc-200 px-6 dark:border-zinc-800/80 sm:px-8;
-  }
+body {
+  background: #020604;
+  color: #c9ffda;
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  overflow-x: hidden;
+}
 
-  /* Label monospace kecil bergaya terminal untuk eyebrow/penanda bagian. */
-  .mono-label {
-    @apply font-mono text-label font-medium uppercase tracking-wider text-zinc-400 dark:text-zinc-500;
-  }
+/* Selection ala terminal */
+::selection {
+  background: #33ff66;
+  color: #020604;
+}
 
-  /* Pita pembatas antar-bagian dengan motif garis diagonal (hatch). */
-  .hatch-divider {
-    @apply h-10 w-full border-y border-zinc-200 dark:border-zinc-800/80;
-    background-image: repeating-linear-gradient(-45deg,
-        theme('colors.zinc.200') 0,
-        theme('colors.zinc.200') 1px,
-        transparent 1px,
-        transparent 8px);
-  }
+/* Scrollbar terminal */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #020604;
+}
+::-webkit-scrollbar-thumb {
+  background: #14301d;
+  border: 2px solid #020604;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1d7a38;
+}
 
-  .dark .hatch-divider {
-    background-image: repeating-linear-gradient(-45deg,
-        theme('colors.zinc.800') 0,
-        theme('colors.zinc.800') 1px,
-        transparent 1px,
-        transparent 8px);
-  }
+/* CRT scanlines overlay */
+.crt::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 2px,
+    rgba(0, 0, 0, 0.22) 3px,
+    rgba(0, 0, 0, 0.22) 4px
+  );
+  mix-blend-mode: multiply;
+}
 
-  /* Kartu/baris bergaya garis tipis yang halus, bukan kartu tebal berbayang. */
-  .line-card {
-    @apply border border-zinc-200 bg-zinc-50/60 transition-colors dark:border-zinc-800 dark:bg-zinc-900/40;
-  }
+.crt::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 61;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 55%,
+    rgba(0, 0, 0, 0.42) 100%
+  );
+}
+
+/* Phosphor glow untuk teks penting */
+.text-glow {
+  text-shadow:
+    0 0 6px rgba(51, 255, 102, 0.75),
+    0 0 22px rgba(51, 255, 102, 0.28);
+}
+
+.text-glow-amber {
+  text-shadow:
+    0 0 6px rgba(255, 176, 0, 0.7),
+    0 0 22px rgba(255, 176, 0, 0.25);
+}
+
+/* Caret block */
+.caret-block {
+  display: inline-block;
+  width: 0.62em;
+  height: 1.15em;
+  vertical-align: text-bottom;
+  background: var(--phosphor);
+  box-shadow: 0 0 10px rgba(51, 255, 102, 0.8);
+  animation: blink 1.06s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* ASCII / panel */
+.term-panel {
+  background: linear-gradient(180deg, rgba(10, 20, 13, 0.92), rgba(6, 13, 8, 0.96));
+  border: 1px solid #14301d;
+  box-shadow:
+    inset 0 1px 0 rgba(51, 255, 102, 0.08),
+    0 0 0 1px rgba(0, 0, 0, 0.6),
+    0 18px 60px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px);
+}
+
+.term-prompt {
+  color: var(--phosphor);
+}
+
+.ascii-dim {
+  color: #1d7a38;
+  text-shadow: none;
+}
+
+/* Grid background halus */
+.bg-blueprint {
+  background-image:
+    linear-gradient(rgba(51, 255, 102, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(51, 255, 102, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 40%, transparent 100%);
+}
+
+/* Light mode: jadi amber paper terminal (tetap terminal, bukan putih polos) */
+html:not(.dark) body {
+  background: #eef3ec;
+  color: #0a140d;
+}
+html:not(.dark) .crt::before,
+html:not(.dark) .crt::after {
+  display: none;
+}
+html:not(.dark) .term-panel {
+  background: #fbfdfa;
+  border-color: #b9cfbd;
+  box-shadow: 0 18px 50px rgba(10, 20, 13, 0.12);
+}
+html:not(.dark) .text-glow {
+  text-shadow: none;
 }
