@@ -34,7 +34,7 @@ export function downloadCV(lang, t) {
   doc.text(id ? "Web Developer & Analis Program" : "Web Developer & Program Analyst", M, y);
   y += 6;
 
-  const contact = [profile.email, "github.com/minzdev", "linkedin.com/in/suparman0921", profile.location]
+  const contact = [profile.location, profile.phone, profile.email, "github.com/minzdev", "linkedin.com/in/suparman0921"]
     .filter(Boolean)
     .join(" | ");
   doc.setFontSize(9);
@@ -73,7 +73,7 @@ export function downloadCV(lang, t) {
 
   section(t("cv.exp"));
   experience.forEach((e, i) => {
-    const bullets = id ? e.bullets : [0, 1, 2, 3].map((j) => t(`exp.${i}.b${j}`));
+    const bullets = id ? e.bullets : e.bullets.map((_, j) => t(`exp.${i}.b${j}`));
     const jobTitle = t(`exp.${i}.title`);
     const jobOrg = t(`exp.${i}.org`);
     const jobDate = t(`exp.${i}.date`);

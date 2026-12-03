@@ -9,7 +9,7 @@ import {
   Activity, Download,
 } from "lucide-react";
 import {
-  SiJavascript, SiReact, SiNodedotjs, SiLaravel, SiMysql, SiFirebase,
+  SiJavascript, SiReact, SiNodedotjs, SiPython, SiLaravel, SiMysql, SiFirebase,
   SiTailwindcss, SiFramer, SiAndroid, SiExpo, SiGooglesheets,
   SiGithub, SiGmail,
 } from "react-icons/si";
@@ -68,6 +68,7 @@ const TECH_ICONS = {
   "JavaScript": { Icon: SiJavascript, color: "#F7DF1E" },
   "React.js": { Icon: SiReact, color: "#61DAFB" },
   "Node.js": { Icon: SiNodedotjs, color: "#5FA04E" },
+  "Python": { Icon: SiPython, color: "#3776AB" },
   "Laravel": { Icon: SiLaravel, color: "#FF2D20" },
   "MySQL": { Icon: SiMysql, color: "#4479A1" },
   "Firebase": { Icon: SiFirebase, color: "#DD2C00" },
@@ -75,7 +76,7 @@ const TECH_ICONS = {
   "Framer Motion": { Icon: SiFramer, color: "#0055FF" },
   "RESTful API": { Icon: Braces, gold: true },
   "Android Development (React Native)": { Icon: SiAndroid, color: "#3DDC84" },
-  "Expo": { Icon: SiExpo },
+  "Expo Go": { Icon: SiExpo },
   "Accounting": { Icon: SiGooglesheets, color: "#34A853" },
   "Manajemen e-Faktur": { Icon: ReceiptText, color: "#16A34A" },
   "e-Bupot": { Icon: ReceiptText, color: "#16A34A" },
@@ -338,7 +339,7 @@ export function PengalamanPage() {
             date={t(`exp.${i}.date`)}
             title={t(`exp.${i}.title`)}
             org={t(`exp.${i}.org`)}
-            bullets={lang === "en" ? [0, 1, 2, 3].map((j) => t(`exp.${i}.b${j}`)) : e.bullets}
+            bullets={lang === "en" ? e.bullets.map((_, j) => t(`exp.${i}.b${j}`)) : e.bullets}
             delay={i * 0.05}
           />
         ))}

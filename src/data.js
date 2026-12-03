@@ -3,12 +3,13 @@ export const profile = {
   name: "Suparman",
   role: "Web Developer",
   tagline: "Junior Web Developer & Analis Program",
-  location: "Jakarta, Indonesia",
+  location: "Jakarta Selatan, DKI Jakarta",
+  phone: "+62 857 9752 2591",
   email: "suparman0921@gmail.com",
   github: "minzdev",
   tag: "WEB DEVELOPER & ANALIS PROGRAM",
   headline: "Membangun web yang bersih, cepat, dan mudah dirawat.",
-  desc: "Latar S1 Teknologi Informasi, tersertifikasi BNSP. Dari company profile sampai sistem informasi — saya ubah kebutuhan jadi aplikasi yang dipakai harian.",
+  desc: "Lulusan S1 Teknologi Informasi bersertifikasi kompetensi Junior Web Developer dan Analis Program, serta alumni DBS Foundation Coding Camp (Fullstack: Front-End & Back-End). Memiliki keahlian dalam mengintegrasikan solusi digital modern dan manajemen Keuangan & Perpajakan.",
 };
 
 export const nav = [
@@ -29,11 +30,11 @@ export const stats = [
 export const techGroups = [
   {
     title: "Software Engineering",
-    items: ["JavaScript", "React.js", "Node.js", "Laravel", "MySQL", "Firebase", "Tailwind CSS", "Framer Motion", "RESTful API"],
+    items: ["JavaScript", "React.js", "Node.js", "Python", "Laravel", "MySQL", "Firebase", "Tailwind CSS", "Framer Motion", "RESTful API"],
   },
   {
     title: "Mobile Development",
-    items: ["Android Development (React Native)", "Expo"],
+    items: ["Android Development (React Native)", "Expo Go"],
   },
   {
     title: "Finance & Taxation",
@@ -129,47 +130,51 @@ export const works = [
 
 export const experience = [
   {
-    date: "Agu 2026 – Feb 2027",
+    date: "Agustus 2026 – Februari 2027",
     title: "Penata Kelola Sistem dan Teknologi Informasi (Bidang Perencanaan)",
     org: "Sekretariat BPSDM Perhubungan · Kementerian Perhubungan",
     bullets: [
-      "Menyusun perencanaan kebutuhan sistem dan teknologi informasi di lingkungan sekretariat.",
-      "Mendokumentasikan usulan dan prioritas pengembangan sistem sesuai kebutuhan bidang.",
-      "Berkoordinasi dengan unit terkait dalam pelaksanaan program TI.",
-      "Menyusun laporan berkala terkait pengelolaan sistem dan TI.",
+      "Bertanggung jawab dalam merancang, mengembangkan, dan memelihara sistem informasi berbasis web untuk pengumpulan data peserta, lulusan diklat, dan data penyerapan kerja alumni.",
+      "Mengelola dan mendistribusikan sistem yang digunakan secara aktif oleh lebih dari 25 unit kerja di bawah naungan BPSDM Perhubungan Kementerian Perhubungan.",
+      "Membuat dan menyusun dokumentasi teknis, panduan pengguna, serta laporan evaluasi pengembangan sistem secara berkala.",
+      "Mengelola, memvalidasi, dan mengintegrasikan data peserta dan lulusan guna memastikan keakuratan informasi untuk mendukung pengambilan keputusan strategis organisasi.",
+      "Memberikan dukungan teknis (IT Support) dan pengujian aplikasi (system testing) guna memastikan kelancaran operasional dan keamanan sistem informasi.",
     ],
   },
   {
-    date: "Feb 2025 – Jul 2025",
-    title: "Back End & Front End Developer",
+    date: "Februari 2025 – Juli 2025",
+    title: "Back End & Front End Developer (Internship)",
     org: "Dicoding x DBS Foundation",
     bullets: [
-      "Bikin aplikasi web front-end pakai JavaScript modern dan komponen yang bisa dipakai ulang.",
-      "Bikin REST API pakai Node.js lengkap dengan validasi dan penanganan error.",
-      "Kerja pakai Git, kode bersih, dan kolaborasi model agile.",
-      "Lulus semua proyek dan submission di Coding Camp DBS Foundation.",
+      "Bertanggung jawab dalam merancang dan membangun arsitektur aplikasi web untuk platform rekomendasi olahraga.",
+      "Mengembangkan antarmuka pengguna (UI) yang responsif dan interaktif menggunakan standar JavaScript, memastikan performa aplikasi yang optimal di berbagai perangkat.",
+      "Membangun layanan back-end yang kokoh untuk menangani manajemen data pengguna, autentikasi, dan logika bisnis aplikasi.",
+      "Berkolaborasi dengan tim Machine Learning untuk mengintegrasikan model rekomendasi ke dalam aplikasi web melalui pengembangan RESTful API, memastikan aliran data yang seamless antara model AI dan pengguna.",
+      "Mengimplementasikan manajemen state yang efisien dan integrasi data eksternal untuk menyajikan konten rekomendasi secara real-time.",
     ],
   },
   {
-    date: "2021 – Agu 2024",
-    title: "Staff Finance & IT Support",
+    date: "Agustus 2021 – Agustus 2024",
+    title: "Staff Finance",
     org: "PT. Magati Unggul",
     bullets: [
-      "Catat dan rekonsiliasi keuangan plus laporan pajak perusahaan.",
-      "Urus administrasi dan kepatuhan pajak.",
-      "Jadi IT support kantor: perangkat dan jaringan.",
-      "Bikin dokumentasi prosedur keuangan dan bantu audit internal.",
+      "Bertanggung jawab atas administrasi perpajakan perusahaan (PPN, PPh 21, PPh Badan) serta berpengalaman dalam adaptasi dan konfigurasi teknis sistem administrasi perpajakan terbaru (Coretax).",
+      "Mengelola penagihan perusahaan melalui penerbitan invoice serta pengelolaan e-Faktur dan e-Bupot (Pajak Penghasilan Pasal 21/23) secara akurat untuk memastikan kepatuhan pelaporan pajak.",
+      "Menyusun laporan keuangan bulanan dan tahunan serta mengelola operasional arus kas perusahaan melalui sistem Corporate Internet Banking.",
+      "Mengelola administrasi kepesertaan BPJS Kesehatan dan BPJS Ketenagakerjaan, mencakup pendaftaran, mutasi karyawan, hingga pelaporan iuran rutin.",
+      "Bertindak sebagai Administrator Tender dalam menyiapkan dokumen administratif dan teknis untuk keperluan pengadaan barang/jasa perusahaan.",
     ],
   },
   {
-    date: "2018 – Mei 2018",
-    title: "Hardware & System Engineer",
+    date: "Maret 2018 – Mei 2018",
+    title: "Hardware & System Engineer (Internship)",
     org: "CV. Salafindo",
     bullets: [
-      "Rakit, install, dan rawat komputer serta jaringan.",
-      "Benerin hardware dan sistem operasi yang bermasalah.",
-      "Setting infrastruktur jaringan biar sistem selalu jalan.",
-      "Bantu user yang kesulitan teknis dan nulis panduan perawatan.",
+      "Melakukan perakitan komponen perangkat keras (PC) dari berbagai spesifikasi, memastikan integritas fisik dan kompatibilitas antar komponen untuk performa maksimal.",
+      "Melakukan instalasi dan konfigurasi sistem operasi (Windows) serta perangkat lunak esensial sesuai kebutuhan pengguna atau standar operasional.",
+      "Menganalisis dan menangani kendala teknis pada komponen PC selama proses perakitan dan pengujian awal.",
+      "Bertanggung jawab penuh dalam melakukan pengujian stabilitas sistem (stress test) dan pengecekan akhir untuk memastikan unit PC berfungsi optimal dan siap digunakan (user-ready) sebelum dikirim ke pelanggan.",
+      "Mencatat spesifikasi hasil pengujian unit untuk memastikan standar kualitas perusahaan terpenuhi.",
     ],
   },
 ];

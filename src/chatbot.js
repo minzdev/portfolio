@@ -13,13 +13,13 @@ const RULES = [
   },
   {
     keywords: ["skill", "keahlian", "bisa apa", "tech", "teknologi", "stack", "kuasai", "mampu", "bahasa pemrogram", "framework", "pakai apa"],
-    id: "Dia biasa pakai JavaScript, React, Node.js, Laravel, MySQL, Firebase, sama Tailwind. Daftar lengkapnya di menu Keahlian.",
-    en: "He usually works with JavaScript, React, Node.js, Laravel, MySQL, Firebase, and Tailwind. Full list on the Skills page.",
+    id: "Dia biasa pakai JavaScript, React, Node.js, Python, Laravel, MySQL, Firebase, sama Tailwind. Daftar lengkapnya di menu Keahlian.",
+    en: "He usually works with JavaScript, React, Node.js, Python, Laravel, MySQL, Firebase, and Tailwind. Full list on the Skills page.",
   },
   {
     keywords: ["pengalaman", "kerja", "experience", "pernah kerja", "riwayat", "career", "karir", "kantor", "bpsdm", "magang", "job"],
-    id: "Terakhir di Sekretariat BPSDM Perhubungan (bidang perencanaan), sebelumnya ikut Coding Camp Dicoding x DBS, staff finance + IT di PT Magati Unggul, dan hardware engineer. Cek menu Pengalaman.",
-    en: "Latest at the BPSDM Perhubungan Secretariat (planning division), previously a Dicoding x DBS Coding Camp, finance + IT staff at PT Magati Unggul, and hardware engineer. See the Experience page.",
+    id: "Terakhir di Sekretariat BPSDM Perhubungan (bidang perencanaan), sebelumnya magang di Dicoding x DBS Foundation, Staff Finance di PT Magati Unggul, dan magang Hardware & System Engineer di CV Salafindo. Cek menu Pengalaman.",
+    en: "Latest at the BPSDM Perhubungan Secretariat (planning division), previously interned at Dicoding x DBS Foundation, Finance Staff at PT Magati Unggul, and Hardware & System Engineer intern at CV Salafindo. See the Experience page.",
   },
   {
     keywords: ["pendidikan", "kuliah", "sekolah", "universitas", "kampus", " ipk", "gpa", "education", "degree", "lulus", "sarjana"],
