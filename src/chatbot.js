@@ -28,8 +28,8 @@ const RULES = [
   },
   {
     keywords: ["proyek", "project", "portfolio", "portofolio", "karya", "hasil", "pernah buat", "bikin apa", "aplikasi", "website", "web apa"],
-    id: "Ada 6 yang live, misalnya MyEkonomi (catat keuangan), 7KCOM (database game), dan Moco Mochi (web UMKM). Lihat semua di menu Proyek.",
-    en: "6 live ones, e.g. MyEkonomi (finance tracker), 7KCOM (game database), and Moco Mochi (SME site). See them all on the Projects page.",
+    id: "Ada 7 yang live, misalnya E-Cash (kasir, stok & laporan), MyEkonomi (catat keuangan), dan 7KCOM (database game). Lihat semua di menu Proyek.",
+    en: "7 live ones, e.g. E-Cash (POS, stock & reports), MyEkonomi (finance tracker), and 7KCOM (game database). See them all on the Projects page.",
   },
   {
     keywords: ["jasa", "layanan", "service", "bikin web", "buat web", "harga", "biaya", "rate", "order", "pesan", "hire", "rekrut", "freelance", "gaji"],

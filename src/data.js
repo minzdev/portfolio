@@ -81,6 +81,14 @@ export const works = [
   {
     year: "2026",
     cat: "Sistem Informasi",
+    title: "E-Cash — Kasir, Stok & Laporan",
+    desc: "Aplikasi kasir (POS), manajemen stok barang, dan laporan transaksi penjualan untuk operasional usaha.",
+    stack: ["React", "Tailwind CSS", "Vite"],
+    link: "https://ecashgiarva.netlify.app/",
+  },
+  {
+    year: "2026",
+    cat: "Sistem Informasi",
     title: "MyEkonomi - Personal Money Tracker",
     desc: "Aplikasi catat keuangan pribadi dengan login, rekap pemasukan dan pengeluaran.",
     stack: ["React", "Firebase", "Tailwind CSS", "Vite"],
