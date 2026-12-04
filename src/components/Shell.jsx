@@ -236,11 +236,18 @@ export function Sidebar({ theme, toggle }) {
     <aside className="no-scrollbar hidden w-[280px] flex-none lg:block lg:sticky lg:top-6 lg:max-h-[calc(100svh-3rem)] lg:overflow-y-auto">
       <div className="flex flex-col gap-4 pb-6">
         {/* brand */}
-        <Link to="/" className="px-1" aria-label={t("aria.home")}>
-          <span className="block text-[19px] font-extrabold tracking-tight text-ink dark:text-white">
-            {profile.name}<span className="text-primary">.</span>
+        <Link to="/" className="group flex items-center gap-3 px-1" aria-label={t("aria.home")}>
+          <img
+            src="/logo.png"
+            alt={`${profile.name} logo`}
+            className="h-10 w-10 flex-none rounded-xl border border-line bg-surface p-1 object-contain transition-transform duration-200 group-hover:scale-105 dark:border-[#262626] dark:bg-[#151515]"
+          />
+          <span className="min-w-0">
+            <span className="block truncate text-[19px] font-extrabold tracking-tight text-ink dark:text-white">
+              {profile.name}<span className="text-primary">.</span>
+            </span>
+            <span className="mt-0.5 block truncate text-[12px] text-muted dark:text-[#8a8a8a]">{profile.role}</span>
           </span>
-          <span className="mt-0.5 block text-[12px] text-muted dark:text-[#8a8a8a]">{profile.role}</span>
         </Link>
 
         {/* kartu menu */}
@@ -314,7 +321,12 @@ export function MobileTopBar({ theme, toggle }) {
     <>
       <div className="sticky top-0 z-40 -mx-8 border-b border-line bg-background/90 px-8 backdrop-blur-xl lg:hidden dark:border-[#232323] dark:bg-[#0b0b0b]/90">
         <div className="flex h-16 items-center justify-between">
-          <Link to="/" className="flex min-w-0 items-center" aria-label={t("aria.home")}>
+          <Link to="/" className="flex min-w-0 items-center gap-2.5" aria-label={t("aria.home")}>
+            <img
+              src="/logo.png"
+              alt={`${profile.name} logo`}
+              className="h-8 w-8 flex-none rounded-lg border border-line bg-surface p-0.5 object-contain dark:border-[#262626] dark:bg-[#151515]"
+            />
             <span className="truncate text-[16px] font-extrabold tracking-tight text-ink dark:text-white">
               {profile.name}<span className="text-primary">.</span>
             </span>
